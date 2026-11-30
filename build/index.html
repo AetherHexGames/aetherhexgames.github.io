@@ -1,10 +1,275 @@
-<html>
-    <head>
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-        <div style="width: 100%; text-align: center;">
-            <img src="../source/icons/DeveloperIcon.png">
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n-title="meta.title">Aether Hex Games — Indie Game Studio</title>
+    <meta
+      name="description"
+      data-i18n-content="meta.description"
+      content="Aether Hex Games is an indie studio crafting playful games — from cozy idle clickers to pixel-art management sims."
+    >
+    <meta name="theme-color" content="#0b0a12">
+    <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.link">Skip to content</a>
+
+    <header class="header">
+      <div class="header__inner container">
+        <a class="brand" href="index.html">
+          <img
+            class="brand__mark"
+            src="assets/logo-ph-transparent.png"
+            width="40"
+            height="40"
+            alt="Aether Hex Games logo"
+            data-i18n-alt="alt.logo"
+          >
+          <span class="brand__name">Aether <span>Hex</span> Games</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle menu"
+          data-i18n-aria="nav.toggle"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Main navigation" data-i18n-aria="nav.label">
+          <ul class="nav__list" role="list">
+            <li>
+              <a class="nav__link" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+            </li>
+            <li>
+              <a class="nav__link" href="games.html" data-i18n="nav.games">Games</a>
+            </li>
+            <li>
+              <a class="nav__link" href="about.html" data-i18n="nav.about">About</a>
+            </li>
+          </ul>
+
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+            <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang__btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <!-- <div class="hero__grid" aria-hidden="true"></div> -->
+        <span class="hex hex--1" aria-hidden="true"></span>
+        <span class="hex hex--2" aria-hidden="true"></span>
+        <span class="hex hex--3" aria-hidden="true"></span>
+        <span class="hex hex--4" aria-hidden="true"></span>
+
+        <div class="hero__inner container">
+          <div>
+            <h1 class="hero__title" data-i18n="hero.title">Games with a spark of <em>aether</em>.</h1>
+            <p class="hero__lede" data-i18n="hero.lede">
+              Aether Hex Games is a small indie studio building playful worlds — from cozy idle
+              clickers to quirky pixel-art sims.
+            </p>
+            <div class="hero__actions" style="margin-top: 1.75rem">
+              <a class="btn btn--primary" href="games.html" data-i18n="hero.cta.games">
+                Explore our games
+              </a>
+              <a class="btn btn--ghost" href="about.html" data-i18n="hero.cta.about">
+                Meet the studio
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__icons">
+            <figure class="game-float">
+              <img
+                src="assets/DuckyClicker/app-icon.png"
+                width="512"
+                height="512"
+                alt="Ducky Clicker app icon showing a sailor duck"
+                data-i18n-alt="alt.ducky.icon"
+              >
+              <figcaption class="game-float__label" data-i18n="hero.float.ducky">Ducky Clicker</figcaption>
+            </figure>
+            <figure class="game-float">
+              <img
+                src="assets/MechSpa/app-icon.png"
+                width="512"
+                height="512"
+                alt="Mech Spa app icon showing a red pixel-art mech"
+                data-i18n-alt="alt.mech.icon"
+              >
+              <figcaption class="game-float__label" data-i18n="hero.float.mech">Mech Spa</figcaption>
+            </figure>
+          </div>
         </div>
-    </body>
+      </section>
+
+      <!-- Featured games -->
+      <section class="section container" aria-labelledby="featured-title">
+        <h2 class="section-title reveal" id="featured-title" data-i18n="featured.title">Our games</h2>
+        <p class="section-lede reveal" data-i18n="featured.lede">
+          Two titles, two very different vibes — both made with the same obsession for feel and fun.
+        </p>
+
+        <div class="card-grid" style="margin-top: 2.25rem">
+          <article class="card reveal">
+            <div class="card__media">
+              <img
+                src="assets/DuckyClicker/app-icon.png"
+                width="512"
+                height="512"
+                loading="lazy"
+                alt="Ducky Clicker app icon showing a sailor duck"
+                data-i18n-alt="alt.ducky.icon"
+              >
+            </div>
+            <div class="card__body">
+              <div class="card__tags">
+                <span class="tag" data-i18n="game.ducky.tag">Idle · Clicker</span>
+                <span class="tag" data-i18n="game.ducky.platform.tag">Android</span>
+              </div>
+              <h3 class="card__title" data-i18n="game.ducky.name">Ducky Clicker</h3>
+              <p class="card__text" data-i18n="game.ducky.blurb">
+                Tap, customize, and collect your way through the coziest bath time on mobile.
+                Unlock hats, build your Duck Center, and gather a whole flock of quacky rewards.
+              </p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--small" href="games.html#duckyclicker" data-i18n="card.cta">
+                  View details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img
+                src="assets/MechSpa/app-icon.png"
+                width="512"
+                height="512"
+                loading="lazy"
+                alt="Mech Spa app icon showing a red pixel-art mech"
+                data-i18n-alt="alt.mech.icon"
+              >
+            </div>
+            <div class="card__body">
+              <div class="card__tags">
+                <span class="tag" data-i18n="game.mech.tag">Management · Pixel art</span>
+                <span class="tag" data-i18n="game.mech.platform.tag">Steam</span>
+              </div>
+              <h3 class="card__title" data-i18n="game.mech.name">Mech Spa</h3>
+              <p class="card__text" data-i18n="game.mech.blurb">
+                Run a relaxing spa for hardworking mechs. Swap oils, refresh facemasks, and
+                customize every hangar so clients keep coming back.
+              </p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--small" href="games.html#mechspa" data-i18n="card.cta">
+                  View details
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About teaser -->
+      <section class="section container" aria-labelledby="about-teaser-title">
+        <div class="split">
+          <div class="reveal">
+            <h2 class="section-title" id="about-teaser-title" data-i18n="about.title">
+              Built by a tiny team
+            </h2>
+            <p class="section-lede" data-i18n="about.text">
+              We're a small studio that believes big fun doesn't need a big budget. Every pixel,
+              sound, and mechanic is crafted with players in mind.
+            </p>
+            <div style="margin-top: 1.75rem">
+              <a class="btn btn--ghost" href="about.html" data-i18n="about.cta">Our story</a>
+            </div>
+          </div>
+
+          <div class="split__media reveal">
+            <img
+              src="assets/MechSpa/feature-graphic.png"
+              width="1024"
+              height="500"
+              loading="lazy"
+              alt="Mech Spa feature graphic"
+              data-i18n-alt="alt.mech.feature"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA band -->
+      <section class="section--tight container" aria-labelledby="cta-title">
+        <div class="cta-band reveal">
+          <h2 class="cta-band__title" id="cta-title" data-i18n="cta.title">
+            Want to work together?
+          </h2>
+          <p class="cta-band__text" data-i18n="cta.text">
+            Collaborations, press kits, or a friendly hello — drop us a line and we'll get back to
+            you.
+          </p>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="mailto:aetherhex.games@gmail.com" data-i18n="cta.button">
+              Get in touch
+            </a>
+            <a class="btn btn--ghost" href="games.html" data-i18n="hero.cta.games">
+              Explore our games
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="index.html">
+              <img
+                class="brand__mark"
+                src="assets/logo-ph-transparent.png"
+                width="40"
+                height="40"
+                alt="Aether Hex Games logo"
+                data-i18n-alt="alt.logo"
+              >
+              <span class="brand__name">Aether <span>Hex</span> Games</span>
+            </a>
+            <p class="footer__tagline" data-i18n="footer.tagline">We fill the cauldron with magic.</p>
+          </div>
+
+          <nav class="footer__nav" aria-label="Footer" data-i18n-aria="nav.label">
+            <a class="footer__link" href="index.html" data-i18n="nav.home">Home</a>
+            <a class="footer__link" href="games.html" data-i18n="nav.games">Games</a>
+            <a class="footer__link" href="about.html" data-i18n="nav.about">About</a>
+            <a class="footer__link" href="mailto:aetherhex.games@gmail.com" data-i18n="footer.contact">
+              Contact
+            </a>
+            <!-- <a class="footer__link" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+              Privacy policy
+            </a> -->
+          </nav>
+        </div>
+
+        <div class="footer__legal">
+          <span>© <span data-year>2026</span> Aether Hex Games. <span data-i18n="footer.rights">All rights reserved.</span></span>
+          <span>www.aether-hex-games.com</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

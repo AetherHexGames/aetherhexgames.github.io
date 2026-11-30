@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n-title="meta.title.games">Our games — Aether Hex Games</title>
+    <meta
+      name="description"
+      data-i18n-content="meta.description"
+      content="Aether Hex Games is an indie studio crafting playful games — from cozy idle clickers to pixel-art management sims."
+    >
+    <meta name="theme-color" content="#0b0a12">
+    <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.link">Skip to content</a>
+
+    <header class="header">
+      <div class="header__inner container">
+        <a class="brand" href="index.html">
+          <img
+            class="brand__mark"
+            src="assets/developer-icon.png"
+            width="40"
+            height="40"
+            alt="Aether Hex Games logo"
+            data-i18n-alt="alt.logo"
+          >
+          <span class="brand__name">Aether <span>Hex</span> Games</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle menu"
+          data-i18n-aria="nav.toggle"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Main navigation" data-i18n-aria="nav.label">
+          <ul class="nav__list" role="list">
+            <li>
+              <a class="nav__link" href="index.html" data-i18n="nav.home">Home</a>
+            </li>
+            <li>
+              <a class="nav__link" href="games.html" aria-current="page" data-i18n="nav.games">Games</a>
+            </li>
+            <li>
+              <a class="nav__link" href="about.html" data-i18n="nav.about">About</a>
+            </li>
+          </ul>
+
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+            <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang__btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Page hero -->
+      <section class="page-hero">
+        <div class="container">
+          <h1 class="page-hero__title" data-i18n="games.title">Our games</h1>
+          <p class="section-lede" data-i18n="games.lede">
+            Dive into the portfolio — screenshots, details, and everything that makes each title
+            tick.
+          </p>
+        </div>
+      </section>
+
+      <!-- Ducky Clicker -->
+      <section class="section container" aria-labelledby="duckyclicker-title">
+        <article class="game" id="duckyclicker">
+          <div class="game__banner reveal">
+            <img
+              src="assets/DuckyClicker/feature-graphic.png"
+              width="1024"
+              height="500"
+              alt="Ducky Clicker feature graphic"
+              data-i18n-alt="alt.ducky.feature"
+            >
+          </div>
+
+          <div class="game__header reveal">
+            <div>
+              <div class="card__tags" style="margin-bottom: 0.6rem">
+                <span class="tag" data-i18n="game.ducky.tag">Idle · Clicker</span>
+                <span class="tag" data-i18n="game.ducky.platform.tag">Android</span>
+              </div>
+              <h2 class="game__title" id="duckyclicker-title" data-i18n="game.ducky.name">
+                Ducky Clicker
+              </h2>
+            </div>
+            <a class="btn btn--ghost btn--small" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+              Privacy policy
+            </a>
+          </div>
+
+          <div class="game__body">
+            <div class="game__prose reveal">
+              <p data-i18n="game.ducky.desc1">
+                Ducky Clicker is a chill idle clicker about raising the world's most pampered duck.
+                Tap to earn, unlock silly hats, and fill your Duck Center with upgrades.
+              </p>
+              <p data-i18n="game.ducky.desc2">
+                Every session brings new unlockables to chase — no pressure, no timers, just bubbles
+                and quacks.
+              </p>
+            </div>
+
+            <div class="game__facts reveal">
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.ducky.fact.genre">Genre</span>
+                <span class="fact__value" data-i18n="game.ducky.fact.genre.value">Idle clicker</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.ducky.fact.platform">Platform</span>
+                <span class="fact__value" data-i18n="game.ducky.fact.platform.value">Android</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.ducky.fact.price">Price</span>
+                <span class="fact__value" data-i18n="game.ducky.fact.price.value">Free to play</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screenshots -->
+          <div class="gallery gallery--portrait reveal" aria-labelledby="ducky-gallery-title">
+            <h3 class="gallery__title" id="ducky-gallery-title" data-i18n="gallery.title">
+              Screenshots
+            </h3>
+            <div class="gallery__track" tabindex="0" role="group" data-i18n-aria="gallery.title">
+              <figure class="gallery__item">
+                <img
+                  src="assets/DuckyClicker/screenshots/screen-1.png"
+                  width="800"
+                  height="1280"
+                  loading="lazy"
+                  alt="Ducky Clicker customization screen"
+                  data-i18n-alt="alt.ducky.screen1"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/DuckyClicker/screenshots/screen-2.png"
+                  width="800"
+                  height="1280"
+                  loading="lazy"
+                  alt="Ducky Clicker unlockables screen"
+                  data-i18n-alt="alt.ducky.screen2"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/DuckyClicker/screenshots/screen-3.png"
+                  width="800"
+                  height="1280"
+                  loading="lazy"
+                  alt="Ducky Clicker Duck Center screen"
+                  data-i18n-alt="alt.ducky.screen3"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/DuckyClicker/screenshots/screen-4.png"
+                  width="800"
+                  height="1280"
+                  loading="lazy"
+                  alt="Ducky Clicker gameplay screen"
+                  data-i18n-alt="alt.ducky.screen4"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/DuckyClicker/screenshots/screen-5.png"
+                  width="800"
+                  height="1280"
+                  loading="lazy"
+                  alt="Ducky Clicker upgrade screen"
+                  data-i18n-alt="alt.ducky.screen5"
+                >
+              </figure>
+            </div>
+            <div class="gallery__controls">
+              <button
+                class="gallery__btn"
+                type="button"
+                data-gallery="prev"
+                aria-label="Previous screenshot"
+                data-i18n-aria="gallery.prev"
+              >
+                <span aria-hidden="true">‹</span>
+              </button>
+              <button
+                class="gallery__btn"
+                type="button"
+                data-gallery="next"
+                aria-label="Next screenshot"
+                data-i18n-aria="gallery.next"
+              >
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mech Spa -->
+        <article class="game" id="mechspa">
+          <div class="game__banner reveal">
+            <img
+              src="assets/MechSpa/feature-graphic.png"
+              width="1024"
+              height="500"
+              alt="Mech Spa feature graphic"
+              data-i18n-alt="alt.mech.feature"
+            >
+          </div>
+
+          <div class="game__header reveal">
+            <div>
+              <div class="card__tags" style="margin-bottom: 0.6rem">
+                <span class="tag" data-i18n="game.mech.tag">Management · Pixel art</span>
+                <span class="tag" data-i18n="game.mech.platform.tag">Pixel art</span>
+              </div>
+              <h2 class="game__title" id="mechspa-title" data-i18n="game.mech.name">Mech Spa</h2>
+            </div>
+          </div>
+
+          <div class="game__body">
+            <div class="game__prose reveal">
+              <p data-i18n="game.mech.desc1">
+                Mech Spa is a pixel-art management game where battle-worn mechs come to unwind.
+                Perform oil changes, facemasks, and other minigames to keep them gleaming.
+              </p>
+              <p data-i18n="game.mech.desc2">
+                Customize the hangar, serve a colorful clientele, and grow your reputation one
+                shiny mech at a time.
+              </p>
+            </div>
+
+            <div class="game__facts reveal">
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.mech.fact.genre">Genre</span>
+                <span class="fact__value" data-i18n="game.mech.fact.genre.value">Management sim</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.mech.fact.platform">Steam</span>
+                <span class="fact__value" data-i18n="game.mech.fact.platform.value">Steam</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label" data-i18n="game.mech.fact.price">Pricing Model</span>
+                <span class="fact__value" data-i18n="game.mech.fact.price.value">Premium</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Screenshots -->
+          <div class="gallery reveal" aria-labelledby="mech-gallery-title">
+            <h3 class="gallery__title" id="mech-gallery-title" data-i18n="gallery.title">
+              Screenshots
+            </h3>
+            <div class="gallery__track" tabindex="0" role="group" data-i18n-aria="gallery.title">
+              <figure class="gallery__item">
+                <img
+                  src="assets/MechSpa/screenshots/client-lobby.jpg"
+                  width="1920"
+                  height="1082"
+                  loading="lazy"
+                  alt="Mech Spa client lobby"
+                  data-i18n-alt="alt.mech.lobby"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/MechSpa/screenshots/facemask-minigame.jpg"
+                  width="1920"
+                  height="1082"
+                  loading="lazy"
+                  alt="Mech Spa facemask minigame"
+                  data-i18n-alt="alt.mech.facemask"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/MechSpa/screenshots/hangar-customization-1.jpg"
+                  width="1920"
+                  height="1082"
+                  loading="lazy"
+                  alt="Mech Spa hangar customization"
+                  data-i18n-alt="alt.mech.hangar1"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/MechSpa/screenshots/hangar-customization-2.jpg"
+                  width="1920"
+                  height="1082"
+                  loading="lazy"
+                  alt="Mech Spa hangar customization detail"
+                  data-i18n-alt="alt.mech.hangar2"
+                >
+              </figure>
+              <figure class="gallery__item">
+                <img
+                  src="assets/MechSpa/screenshots/oil-change-minigame.jpg"
+                  width="1920"
+                  height="1082"
+                  loading="lazy"
+                  alt="Mech Spa oil change minigame"
+                  data-i18n-alt="alt.mech.oil"
+                >
+              </figure>
+            </div>
+            <div class="gallery__controls">
+              <button
+                class="gallery__btn"
+                type="button"
+                data-gallery="prev"
+                aria-label="Previous screenshot"
+                data-i18n-aria="gallery.prev"
+              >
+                <span aria-hidden="true">‹</span>
+              </button>
+              <button
+                class="gallery__btn"
+                type="button"
+                data-gallery="next"
+                aria-label="Next screenshot"
+                data-i18n-aria="gallery.next"
+              >
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- CTA -->
+      <section class="section--tight container" aria-labelledby="cta-title">
+        <div class="cta-band reveal">
+          <h2 class="cta-band__title" id="cta-title" data-i18n="cta.title">
+            Want to work together?
+          </h2>
+          <p class="cta-band__text" data-i18n="cta.text">
+            Collaborations, press kits, or a friendly hello — drop us a line and we'll get back to
+            you.
+          </p>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="mailto:aetherhex.games@gmail.com" data-i18n="cta.button">
+              Get in touch
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="index.html">
+              <img
+                class="brand__mark"
+                src="assets/developer-icon.png"
+                width="40"
+                height="40"
+                alt="Aether Hex Games logo"
+                data-i18n-alt="alt.logo"
+              >
+              <span class="brand__name">Aether <span>Hex</span> Games</span>
+            </a>
+            <p class="footer__tagline" data-i18n="footer.tagline">Small team. Big heart.</p>
+          </div>
+
+          <nav class="footer__nav" aria-label="Footer" data-i18n-aria="nav.label">
+            <a class="footer__link" href="index.html" data-i18n="nav.home">Home</a>
+            <a class="footer__link" href="games.html" data-i18n="nav.games">Games</a>
+            <a class="footer__link" href="about.html" data-i18n="nav.about">About</a>
+            <a class="footer__link" href="mailto:aetherhex.games@gmail.com" data-i18n="footer.contact">
+              Contact
+            </a>
+            <a class="footer__link" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+              Privacy policy
+            </a>
+          </nav>
+        </div>
+
+        <div class="footer__legal">
+          <span>© <span data-year>2026</span> Aether Hex Games. <span data-i18n="footer.rights">All rights reserved.</span></span>
+          <span>www.aether-hex-games.com</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

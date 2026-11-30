@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n-title="meta.title.about">About — Aether Hex Games</title>
+    <meta
+      name="description"
+      data-i18n-content="meta.description"
+      content="Aether Hex Games is an indie studio crafting playful games — from cozy idle clickers to pixel-art management sims."
+    >
+    <meta name="theme-color" content="#0b0a12">
+    <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.link">Skip to content</a>
+
+    <header class="header">
+      <div class="header__inner container">
+        <a class="brand" href="index.html">
+          <img
+            class="brand__mark"
+            src="assets/developer-icon.png"
+            width="40"
+            height="40"
+            alt="Aether Hex Games logo"
+            data-i18n-alt="alt.logo"
+          >
+          <span class="brand__name">Aether <span>Hex</span> Games</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle menu"
+          data-i18n-aria="nav.toggle"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Main navigation" data-i18n-aria="nav.label">
+          <ul class="nav__list" role="list">
+            <li>
+              <a class="nav__link" href="index.html" data-i18n="nav.home">Home</a>
+            </li>
+            <li>
+              <a class="nav__link" href="games.html" data-i18n="nav.games">Games</a>
+            </li>
+            <li>
+              <a class="nav__link" href="about.html" aria-current="page" data-i18n="nav.about">About</a>
+            </li>
+          </ul>
+
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+            <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang__btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Page hero -->
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow" data-i18n="about.eyebrow">The studio</p>
+          <h1 class="page-hero__title" data-i18n="about.hero.title">About the studio</h1>
+          <p class="section-lede" data-i18n="about.hero.lede">
+            Who we are, what we believe, and how to reach us.
+          </p>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section class="section container" aria-labelledby="story-title">
+        <div class="split split--reverse">
+          <div class="reveal">
+            <p class="eyebrow" data-i18n="about.eyebrow">The studio</p>
+            <h2 class="section-title" id="story-title" data-i18n="story.title">Who we are</h2>
+            <div class="prose" style="margin-top: 1.25rem">
+              <p data-i18n="story.p1">
+                Aether Hex Games is an independent game studio with a simple mission: make the
+                games we'd want to play ourselves.
+              </p>
+              <p data-i18n="story.p2">
+                Our name mixes the endless energy of aether with the structure of a hex —
+                imagination held together by careful craft.
+              </p>
+              <p data-i18n="story.p3">
+                We keep the team small and the scope honest, polishing every detail instead of
+                chasing bloat.
+              </p>
+            </div>
+          </div>
+
+          <div class="split__media reveal">
+            <img
+              src="assets/DuckyClicker/feature-graphic.png"
+              width="1024"
+              height="500"
+              alt="Ducky Clicker feature graphic"
+              data-i18n-alt="alt.ducky.feature"
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Values -->
+      <section class="section container" aria-labelledby="values-title">
+        <p class="eyebrow reveal" data-i18n="about.eyebrow">The studio</p>
+        <h2 class="section-title reveal" id="values-title" data-i18n="values.title">
+          What we believe
+        </h2>
+
+        <div class="value-grid" style="margin-top: 2.25rem">
+          <article class="value reveal">
+            <div class="value__hex" aria-hidden="true"></div>
+            <h3 class="value__title" data-i18n="value1.title">Players first</h3>
+            <p class="value__text" data-i18n="value1.text">
+              Every decision starts with one question: does this make the game more fun?
+            </p>
+          </article>
+
+          <article class="value reveal">
+            <div class="value__hex" aria-hidden="true"></div>
+            <h3 class="value__title" data-i18n="value2.title">Handcrafted</h3>
+            <p class="value__text" data-i18n="value2.text">
+              We'd rather ship ten great levels than a hundred forgettable ones.
+            </p>
+          </article>
+
+          <article class="value reveal">
+            <div class="value__hex" aria-hidden="true"></div>
+            <h3 class="value__title" data-i18n="value3.title">Small &amp; focused</h3>
+            <p class="value__text" data-i18n="value3.text">
+              Small team, short loops, honest scope — that's how we finish what we start.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section container" aria-labelledby="contact-title">
+        <div class="contact reveal">
+          <div>
+            <p class="eyebrow" data-i18n="footer.contact">Contact</p>
+            <h2 class="section-title" id="contact-title" data-i18n="contact.title">Say hello</h2>
+            <p class="section-lede" data-i18n="contact.text">
+              Questions, feedback, or just want to say hi? We read every message.
+            </p>
+          </div>
+
+          <div>
+            <a
+              class="contact__email"
+              href="mailto:aetherhex.games@gmail.com"
+              aria-label="Contact email"
+              data-i18n-aria="contact.email.label"
+            >aetherhex.games@gmail.com</a>
+          </div>
+
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="games.html" data-i18n="hero.cta.games">
+              Explore our games
+            </a>
+            <a class="btn btn--ghost" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+              Privacy policy
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="index.html">
+              <img
+                class="brand__mark"
+                src="assets/developer-icon.png"
+                width="40"
+                height="40"
+                alt="Aether Hex Games logo"
+                data-i18n-alt="alt.logo"
+              >
+              <span class="brand__name">Aether <span>Hex</span> Games</span>
+            </a>
+            <p class="footer__tagline" data-i18n="footer.tagline">Small team. Big heart.</p>
+          </div>
+
+          <nav class="footer__nav" aria-label="Footer" data-i18n-aria="nav.label">
+            <a class="footer__link" href="index.html" data-i18n="nav.home">Home</a>
+            <a class="footer__link" href="games.html" data-i18n="nav.games">Games</a>
+            <a class="footer__link" href="about.html" data-i18n="nav.about">About</a>
+            <a class="footer__link" href="mailto:aetherhex.games@gmail.com" data-i18n="footer.contact">
+              Contact
+            </a>
+            <a class="footer__link" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+              Privacy policy
+            </a>
+          </nav>
+        </div>
+
+        <div class="footer__legal">
+          <span>© <span data-year>2026</span> Aether Hex Games. <span data-i18n="footer.rights">All rights reserved.</span></span>
+          <span>www.aether-hex-games.com</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,104 +1,312 @@
-<html>
-    <head>
-        <title>Privacy</title>
-        <link rel="stylesheet" href="../styles.css">
-    </head>
-    <body>
-        <img src="../../source/icons/DC_Logo.png" style="width: 100%; max-height: 300px; object-fit: contain;">
-        <p><strong>Última actualización:</strong> 14 de agosto de 2026</p>
-        <h2>1. Introducción</h2>
-        <p>Esta Política de Privacidad describe cómo <strong>Aether Hex Games</strong> ("nosotros", "nuestro" o "nos") gestiona
-            la información en relación con la aplicación móvil <strong>Ducky Clicker</strong> ("la Aplicación").</p>
-        <p>Nos comprometemos a proteger tu privacidad. <strong>Esta Aplicación no recopila, almacena ni procesa datos personales
-                directamente.</strong> Sin embargo, utilizamos servicios de terceros que pueden recopilar información limitada
-            para fines publicitarios y de facturación, tal como se describe a continuación.</p>
-        <h2>2. Información que NO recopilamos</h2>
-        <p>Nuestra Aplicación <strong>no recopila directamente</strong> ninguno de los siguientes datos personales:</p>
-        <ul>
-            <li>Nombre, dirección de correo electrónico, número de teléfono u otra información de contacto.</li>
-            <li>Ubicación precisa o aproximada del dispositivo.</li>
-            <li>Fotos, videos, archivos de audio o contenido multimedia.</li>
-            <li>Información de contactos, calendario o SMS.</li>
-            <li>Identificadores de cuenta de usuario creados por nosotros.</li>
-        </ul>
-        <p>No requerimos que los usuarios se registren ni creen una cuenta para utilizar la Aplicación.</p>
-        <h2>3. Servicios de terceros</h2>
-        <p>Aunque no recopilamos datos personales directamente, integramos los siguientes servicios de terceros que pueden
-            recopilar información del dispositivo y de uso:</p>
-        <h3>3.1 Google AdMob (Publicidad)</h3>
-        <p>Utilizamos Google AdMob para mostrar anuncios dentro de la Aplicación. AdMob, operado por Google LLC, puede recopilar
-            y procesar cierta información para mostrar anuncios personalizados o no personalizados, incluyendo:</p>
-        <ul>
-            <li><strong>Identificadores del dispositivo:</strong> como el ID de publicidad de Android (AAID).</li>
-            <li><strong>Datos de uso:</strong> interacciones con los anuncios, tiempo de visualización y clics.</li>
-            <li><strong>Información técnica:</strong> tipo de dispositivo, sistema operativo, idioma y configuración regional.
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n-title="privacy.title">Política de Privacidad — Ducky Clicker — Aether Hex Games</title>
+    <meta
+      name="description"
+      content="Política de privacidad de la aplicación Ducky Clicker de Aether Hex Games."
+    >
+    <meta name="theme-color" content="#0b0a12">
+    <link rel="icon" type="image/png" href="../assets/developer-icon.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.link">Saltar al contenido</a>
+
+    <header class="header">
+      <div class="header__inner container">
+        <a class="brand" href="../index.html">
+          <img
+            class="brand__mark"
+            src="../assets/developer-icon.png"
+            width="40"
+            height="40"
+            alt="Aether Hex Games logo"
+            data-i18n-alt="alt.logo"
+          >
+          <span class="brand__name">Aether <span>Hex</span> Games</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menú"
+          data-i18n-aria="nav.toggle"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Navegación principal" data-i18n-aria="nav.label">
+          <ul class="nav__list" role="list">
+            <li>
+              <a class="nav__link" href="../index.html" data-i18n="nav.home">Inicio</a>
             </li>
+            <li>
+              <a class="nav__link" href="../games.html" data-i18n="nav.games">Juegos</a>
+            </li>
+            <li>
+              <a class="nav__link" href="../about.html" data-i18n="nav.about">Nosotros</a>
+            </li>
+          </ul>
+
+          <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="lang.label">
+            <button class="lang__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+            <button class="lang__btn" type="button" data-lang="es" aria-pressed="true">ES</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Ducky Clicker</p>
+          <h1 class="page-hero__title">Política de Privacidad</h1>
+        </div>
+      </section>
+
+      <article class="section container prose">
+        <p><strong>Última actualización:</strong> 14 de agosto de 2026</p>
+
+        <h2>1. Introducción</h2>
+        <p>
+          Esta Política de Privacidad describe cómo <strong>Aether Hex Games</strong> ("nosotros",
+          "nuestro" o "nos") gestiona la información en relación con la aplicación móvil
+          <strong>Ducky Clicker</strong> ("la Aplicación").
+        </p>
+        <p>
+          Nos comprometemos a proteger tu privacidad. <strong
+            >Esta Aplicación no recopila, almacena ni procesa datos personales directamente.</strong
+          >
+          Sin embargo, utilizamos servicios de terceros que pueden recopilar información limitada
+          para fines publicitarios y de facturación, tal como se describe a continuación.
+        </p>
+
+        <h2>2. Información que NO recopilamos</h2>
+        <p>
+          Nuestra Aplicación <strong>no recopila directamente</strong> ninguno de los siguientes
+          datos personales:
+        </p>
+        <ul>
+          <li>
+            Nombre, dirección de correo electrónico, número de teléfono u otra información de
+            contacto.
+          </li>
+          <li>Ubicación precisa o aproximada del dispositivo.</li>
+          <li>Fotos, videos, archivos de audio o contenido multimedia.</li>
+          <li>Información de contactos, calendario o SMS.</li>
+          <li>Identificadores de cuenta de usuario creados por nosotros.</li>
+        </ul>
+        <p>
+          No requerimos que los usuarios se registren ni creen una cuenta para utilizar la
+          Aplicación.
+        </p>
+
+        <h2>3. Servicios de terceros</h2>
+        <p>
+          Aunque no recopilamos datos personales directamente, integramos los siguientes servicios
+          de terceros que pueden recopilar información del dispositivo y de uso:
+        </p>
+
+        <h3>3.1 Google AdMob (Publicidad)</h3>
+        <p>
+          Utilizamos Google AdMob para mostrar anuncios dentro de la Aplicación. AdMob, operado por
+          Google LLC, puede recopilar y procesar cierta información para mostrar anuncios
+          personalizados o no personalizados, incluyendo:
+        </p>
+        <ul>
+          <li>
+            <strong>Identificadores del dispositivo:</strong> como el ID de publicidad de Android
+            (AAID).
+          </li>
+          <li>
+            <strong>Datos de uso:</strong> interacciones con los anuncios, tiempo de visualización
+            y clics.
+          </li>
+          <li>
+            <strong>Información técnica:</strong> tipo de dispositivo, sistema operativo, idioma y
+            configuración regional.
+          </li>
         </ul>
         <p>Esta información se utiliza para:</p>
         <ul>
-            <li>Mostrar anuncios relevantes (personalizados o contextuales).</li>
-            <li>Medir la efectividad de las campañas publicitarias.</li>
-            <li>Prevenir fraudes y abusos en la publicidad.</li>
+          <li>Mostrar anuncios relevantes (personalizados o contextuales).</li>
+          <li>Medir la efectividad de las campañas publicitarias.</li>
+          <li>Prevenir fraudes y abusos en la publicidad.</li>
         </ul>
-        <p><strong>Para más información sobre cómo Google utiliza tus datos, consulta:</strong></p>
+        <p>
+          <strong
+            >Para más información sobre cómo Google utiliza tus datos, consulta:</strong
+          >
+        </p>
         <ul>
-            <li><a href="https://policies.google.com/privacy">Política de Privacidad de Google</a></li>
-            <li><a href="https://policies.google.com/technologies/partner-sites">Cómo Google utiliza la información de sitios
-                    web o aplicaciones que utilizan sus servicios</a></li>
+          <li>
+            <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>
+          </li>
+          <li>
+            <a href="https://policies.google.com/technologies/partner-sites"
+              >Cómo Google utiliza la información de sitios web o aplicaciones que utilizan sus
+              servicios</a
+            >
+          </li>
         </ul>
-        <p><strong>Opciones del usuario:</strong> Puedes gestionar tus preferencias de publicidad personalizada desde la
-            configuración de tu dispositivo Android:</p>
+        <p>
+          <strong>Opciones del usuario:</strong> Puedes gestionar tus preferencias de publicidad
+          personalizada desde la configuración de tu dispositivo Android:
+        </p>
         <ul>
-            <li><strong>Configuración &gt; Google &gt; Anuncios &gt; Restablecer ID de publicidad</strong> o <strong>Optar por
-                    no recibir personalización de anuncios</strong>.</li>
+          <li>
+            <strong>Configuración &gt; Google &gt; Anuncios &gt; Restablecer ID de publicidad</strong>
+            o <strong>Optar por no recibir personalización de anuncios</strong>.
+          </li>
         </ul>
+
         <h3>3.2 Google Play Billing (Compras dentro de la aplicación)</h3>
-        <p>La Aplicación utiliza la biblioteca de facturación de Google Play para gestionar compras dentro de la aplicación
-            (como contenido premium, moneda virtual o desbloqueo de niveles).</p>
-        <p>Google Play procesa toda la información de pago (tarjetas de crédito, cuentas de pago, etc.) de forma segura y
-            directa. <strong>Nosotros no tenemos acceso a tus datos financieros ni almacenamos información de pago en nuestros
-                servidores.</strong> Google gestiona la transacción completa.</p>
-        <p><strong>Para más información, consulta:</strong></p>
+        <p>
+          La Aplicación utiliza la biblioteca de facturación de Google Play para gestionar compras
+          dentro de la aplicación (como contenido premium, moneda virtual o desbloqueo de niveles).
+        </p>
+        <p>
+          Google Play procesa toda la información de pago (tarjetas de crédito, cuentas de pago,
+          etc.) de forma segura y directa.
+          <strong
+            >Nosotros no tenemos acceso a tus datos financieros ni almacenamos información de pago
+            en nuestros servidores.</strong
+          >
+          Google gestiona la transacción completa.
+        </p>
+        <p>
+          <strong>Para más información, consulta:</strong>
+        </p>
         <ul>
-            <li><a href="https://payments.google.com/payments/u/0/privacycenter">Política de Privacidad de Google Payments</a>
-            </li>
+          <li>
+            <a href="https://payments.google.com/payments/u/0/privacycenter"
+              >Política de Privacidad de Google Payments</a
+            >
+          </li>
         </ul>
+
         <h2>4. Permisos de la aplicación</h2>
         <p>La Aplicación puede solicitar los siguientes permisos exclusivamente para su funcionamiento:</p>
         <ul>
-            <li><strong>Acceso a Internet:</strong> necesario para cargar anuncios y verificar compras.</li>
-            <li><strong>Acceso al estado de la red:</strong> para optimizar el uso de datos.</li>
+          <li><strong>Acceso a Internet:</strong> necesario para cargar anuncios y verificar compras.</li>
+          <li><strong>Acceso al estado de la red:</strong> para optimizar el uso de datos.</li>
         </ul>
-        <p>No solicitamos permisos sensibles como ubicación, contactos, cámara, micrófono o almacenamiento externo.</p>
-        <h2>5. Seguridad de la información</h2>
-        <p>Aunque no almacenamos datos personales, nos aseguramos de que todas las comunicaciones entre la Aplicación y los
-            servicios de terceros (AdMob y Google Play Billing) se realicen a través de conexiones encriptadas (HTTPS/TLS).</p>
-        <h2>6. Derechos de los usuarios</h2>
-        <p>Dependiendo de tu ubicación, puedes tener los siguientes derechos respecto a tus datos personales:</p>
-        <ul>
-            <li><strong>Acceso:</strong> solicitar información sobre qué datos se procesan.</li>
-            <li><strong>Rectificación:</strong> corregir datos inexactos.</li>
-            <li><strong>Eliminación:</strong> solicitar la eliminación de tus datos.</li>
-            <li><strong>Oposición:</strong> oponerte al procesamiento de datos para fines publicitarios.</li>
-            <li><strong>Portabilidad:</strong> recibir tus datos en un formato estructurado.</li>
-        </ul>
-        <p>Dado que no almacenamos datos personales directamente, para ejercer estos derechos respecto a la información
-            procesada por Google, te recomendamos contactar directamente a Google a través de su <a
-                href="https://myaccount.google.com/privacy">Centro de Privacidad</a>.</p>
-        <h2>7. Privacidad de los menores</h2>
-        <p>Nuestra Aplicación no está dirigida a menores de 13 años (o la edad mínima aplicable en tu jurisdicción). Si eres
-            padre, madre o tutor y crees que tu hijo nos ha proporcionado información personal, contáctanos y tomaremos las
-            medidas necesarias para eliminar dicha información.</p>
-        <p>Además, hemos configurado AdMob para cumplir con la Ley de Protección de la Privacidad de los Niños en Línea (COPPA)
-            y no mostrar anuncios personalizados a usuarios que se identifiquen como menores de edad.</p>
-        <h2>8. Cambios en esta política</h2>
-        <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier cambio será publicado en esta página con una
-            nueva fecha de "Última actualización". Te recomendamos revisar esta política periódicamente. El uso continuado de la
-            Aplicación después de cualquier modificación constituye la aceptación de los cambios.</p>
-        <h2>9. Contacto</h2>
-        <p>Si tienes preguntas, inquietudes o solicitudes relacionadas con esta Política de Privacidad, puedes contactarnos en:
+        <p>
+          No solicitamos permisos sensibles como ubicación, contactos, cámara, micrófono o
+          almacenamiento externo.
         </p>
-        <p><strong>Aether Hex Games</strong><br>
-            Correo electrónico: <strong>[<a href="mailto:aetherhex.games@gmail.com">aetherhex.games@gmail.com</a>]</strong></p>
-    </body>
+
+        <h2>5. Seguridad de la información</h2>
+        <p>
+          Aunque no almacenamos datos personales, nos aseguramos de que todas las comunicaciones
+          entre la Aplicación y los servicios de terceros (AdMob y Google Play Billing) se realicen
+          a través de conexiones encriptadas (HTTPS/TLS).
+        </p>
+
+        <h2>6. Derechos de los usuarios</h2>
+        <p>
+          Dependiendo de tu ubicación, puedes tener los siguientes derechos respecto a tus datos
+          personales:
+        </p>
+        <ul>
+          <li><strong>Acceso:</strong> solicitar información sobre qué datos se procesan.</li>
+          <li><strong>Rectificación:</strong> corregir datos inexactos.</li>
+          <li><strong>Eliminación:</strong> solicitar la eliminación de tus datos.</li>
+          <li>
+            <strong>Oposición:</strong> oponerte al procesamiento de datos con fines publicitarios.
+          </li>
+          <li>
+            <strong>Portabilidad:</strong> recibir tus datos en un formato estructurado.
+          </li>
+        </ul>
+        <p>
+          Dado que no almacenamos datos personales directamente, para ejercer estos derechos
+          respecto a la información procesada por Google, te recomendamos contactar directamente a
+          Google a través de su
+          <a href="https://myaccount.google.com/privacy">Centro de Privacidad</a>.
+        </p>
+
+        <h2>7. Privacidad de los menores</h2>
+        <p>
+          Nuestra Aplicación no está dirigida a menores de 13 años (o la edad mínima aplicable en
+          tu jurisdicción). Si eres padre, madre o tutor y crees que tu hijo nos ha proporcionado
+          información personal, contáctanos y tomaremos las medidas necesarias para eliminar dicha
+          información.
+        </p>
+        <p>
+          Además, hemos configurado AdMob para cumplir con la Ley de Protección de la Privacidad de
+          los Niños en Línea (COPPA) y no mostrar anuncios personalizados a usuarios que se
+          identifiquen como menores de edad.
+        </p>
+
+        <h2>8. Cambios en esta política</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier cambio será
+          publicado en esta página con una nueva fecha de "Última actualización". Te recomendamos
+          revisar esta política periódicamente. El uso continuado de la Aplicación después de
+          cualquier modificación constituye la aceptación de los cambios.
+        </p>
+
+        <h2>9. Contacto</h2>
+        <p>
+          Si tienes preguntas, inquietudes o solicitudes relacionadas con esta Política de
+          Privacidad, puedes contactarnos en:
+        </p>
+        <p>
+          <strong>Aether Hex Games</strong><br />
+          Correo electrónico:
+          <strong
+            >[<a href="mailto:aetherhex.games@gmail.com">aetherhex.games@gmail.com</a>]</strong
+          >
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="../index.html">
+              <img
+                class="brand__mark"
+                src="../assets/developer-icon.png"
+                width="40"
+                height="40"
+                alt="Aether Hex Games logo"
+                data-i18n-alt="alt.logo"
+              >
+              <span class="brand__name">Aether <span>Hex</span> Games</span>
+            </a>
+            <p class="footer__tagline" data-i18n="footer.tagline">Equipo pequeño. Gran corazón.</p>
+          </div>
+
+          <nav class="footer__nav" aria-label="Pie de página" data-i18n-aria="nav.label">
+            <a class="footer__link" href="../index.html" data-i18n="nav.home">Inicio</a>
+            <a class="footer__link" href="../games.html" data-i18n="nav.games">Juegos</a>
+            <a class="footer__link" href="../about.html" data-i18n="nav.about">Nosotros</a>
+            <a class="footer__link" href="mailto:aetherhex.games@gmail.com" data-i18n="footer.contact">
+              Contacto
+            </a>
+            <a class="footer__link" href="privacy.html" data-i18n="footer.privacy">
+              Política de privacidad
+            </a>
+          </nav>
+        </div>
+
+        <div class="footer__legal">
+          <span
+            >© <span data-year>2026</span> Aether Hex Games.
+            <span data-i18n="footer.rights">Todos los derechos reservados.</span></span
+          >
+          <span>www.aether-hex-games.com</span>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
