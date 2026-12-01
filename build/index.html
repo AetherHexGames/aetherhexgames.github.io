@@ -66,13 +66,25 @@
     <main id="main">
       <!-- Hero -->
       <section class="hero">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+          tabindex="-1"
+        >
+          <source src="assets/animated-video-bg.webm" type="video/webm">
+          Your browser does not support HTML video.
+        </video>
         <div class="hero__bg" aria-hidden="true"></div>
         <!-- <div class="hero__grid" aria-hidden="true"></div> -->
         <span class="hex hex--1" aria-hidden="true"></span>
         <span class="hex hex--2" aria-hidden="true"></span>
         <span class="hex hex--3" aria-hidden="true"></span>
         <span class="hex hex--4" aria-hidden="true"></span>
-
         <div class="hero__inner container">
           <div>
             <h1 class="hero__title" data-i18n="hero.title">Games with a spark of <em>aether</em>.</h1>
@@ -259,7 +271,7 @@
             <a class="footer__link" href="mailto:aetherhex.games@gmail.com" data-i18n="footer.contact">
               Contact
             </a>
-            <!-- <a class="footer__link" href="duckyclicker/privacy.html" data-i18n="footer.privacy">
+            <!-- <a class="footer__link" href="privacy.html" data-i18n="footer.privacy">
               Privacy policy
             </a> -->
           </nav>
