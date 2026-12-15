@@ -17,7 +17,7 @@
 |---|---|
 | Performance | **Not measured.** 2 critical payload defects, both fixed. 14.4 MB → 1.19 MB first load on `/index.html` |
 | Accessibility | Structure was already strong. 4 provable defects found, **all fixed**. Manual/sr pass still pending |
-| SEO | Crawlable and technically clean, but thin on signals. 0 fixed, 6 open |
+| SEO | Crawlable and technically clean. Duplicate descriptions **fixed**; 5 signal gaps open |
 | Best Practices | Solid. No defects found |
 | Agentic Browsing | Not evaluated (no browser) |
 
@@ -135,8 +135,11 @@ main CTA on every page.
 
 ## Medium (9 found, 0 fixed — open backlog)
 
-7. **Duplicate meta descriptions.** `games.html:7-11` and `about.html:7-11` reuse the homepage
-   description verbatim. Write page-specific ones.
+7. **Duplicate meta descriptions — FIXED.** `games.html` and `about.html` reused the homepage
+   description verbatim (all three pointed at the single `meta.description` key). Each page now has a
+   unique, page-specific description in both dictionaries **and** in the static HTML, and the games
+   and about titles were rewritten to lead with searchable terms.
+   See the [copy pass](#follow-up-pass--site-copy--metadata) below.
 8. **No canonical URLs** on any page. With `www.aether-hex-games.com` plus GitHub Pages host
    aliasing, add `<link rel="canonical">`.
 9. **No Open Graph / Twitter Card tags.** Link previews when press or players share are
@@ -180,6 +183,67 @@ main CTA on every page.
 
 ---
 
+## Follow-up pass — site copy & metadata
+
+A second pass reviewing every title, meta description and on-page string surfaced problems the
+original audit did not catch, because they live in the **i18n dictionary** rather than in the HTML
+markup. Since the language switch runs client-side, the static HTML is what crawlers see while users
+see the dictionary — so any divergence between the two is invisible to a markup-only review.
+
+**Metadata (SEO):**
+
+| Page | Title | Description |
+|---|---|---|
+| `index.html` | `Aether Hex Games — Indie Game Studio` (36c) | 144c — now names both games |
+| `games.html` | `Ducky Clicker & Mech Spa — Aether Hex Games` (43c) *(was "Our games — …")* | 138c — unique |
+| `about.html` | `About the Studio — Aether Hex Games` (35c) *(was "About — …")* | 135c — unique |
+| `duckyclicker/privacy.html` | unchanged (57c) | 139c — now states the actual policy posture |
+
+Descriptions are unique per page in **both** languages, 135–144 characters, and the game names
+(`Ducky Clicker`, `Mech Spa`) now appear in titles and descriptions — those are the terms people
+actually search. The home title was deliberately left alone: it is the branded query page and
+already reads well.
+
+**Text bugs found and fixed:**
+
+1. **`game.mech.platform.tag` said "Premium" in the English dictionary** — that is the *price*
+   model, not a platform. The Spanish dictionary had it right at `"Steam"`, which confirmed the
+   bug. Also `games.html` rendered the same badge as `"Pixel art"`, duplicating the genre tag beside
+   it. Both now read **Steam**.
+2. **`footer.tagline` collapsed three different authored lines into one.** Home authored "We fill
+   the cauldron with magic.", the inner pages "Small team. Big heart.", and the dictionary held a
+   third, weaker variant ("The cauldron of games with magic.") that overwrote all of them on every
+   page load. Split into `footer.tagline.home` and `footer.tagline.studio`; the awkward dictionary
+   variant is gone and each page keeps its intended line.
+3. **Mech Spa fact labels were wrong in the markup.** `games.html` labelled the platform row
+   `"Steam"` and the price row `"Pricing Model"`, while Ducky Clicker used `"Platform"` / `"Price"`
+   for the same facts — two different vocabularies on one page. Both games now read
+   **Genre / Platform / Price**.
+4. **Spanish was missing four keys**, so `game.mech.fact.platform`, `.platform.value`, `.fact.price`
+   and `.fact.price.value` silently fell back to English for Spanish visitors. Added
+   (`Plataforma`, `Steam`, `Precio`, `Premium`).
+5. **Hero headline drifted.** Static HTML said "Games with a spark of *aether*." while the
+   dictionary rendered "Every game with a spark of *aether*." — crawlers indexed a headline users
+   never saw. HTML now matches the dictionary.
+6. **Punctuation drift** in `game.ducky.desc2` (`:` in HTML vs `—` in the dictionary); aligned.
+
+**Verification:** `node --check` clean; 0 missing dictionary keys across 4 pages; every
+`data-i18n` string in the markup now matches the English dictionary, with the sole exceptions being
+the language-locked Spanish privacy page (by design). Titles 35–57 characters, descriptions 135–144.
+
+**Open question for you:** `game.ducky.fact.platform.value` rendered `Android / Web` in the markup
+but the dictionary overwrote it with `Android` on every load — so the live site already said
+"Android". I made the markup match (`Android`) rather than guess. **If Ducky Clicker has a web
+build, say so and I will set both to `Android / Web`** — that is the better search term.
+
+**Dead dictionary keys — REMOVED.** `hero.eyebrow`, `featured.eyebrow`, `about.eyebrow`, and — in
+Spanish only — `game.mech.fact.art`, `.art.value`, `.fact.setting`, `.setting.value`. Nothing in the
+markup referenced them, and the four Mech Spa keys had no English counterpart at all. Both
+dictionaries are now **94 keys with identical key sets**. If those two Mech Spa facts
+(*Arte* / *Ambiente*) are wanted on `games.html` later, re-add the keys alongside the markup.
+
+---
+
 ## What was already good
 
 Worth recording so it is not broken later:
@@ -200,8 +264,8 @@ Worth recording so it is not broken later:
 
 1. **Shrink `DuckyClicker/app-icon.png`** — 737 KB → ~15 KB for the same job. Now the biggest single
    item on the page and a one-file fix.
-2. **Head hygiene** — canonical, OG, JSON-LD, unique descriptions, robots, sitemap, font `preconnect`.
-   All mechanical, all high-leverage for a storefront.
+2. **Head hygiene** — canonical, OG, JSON-LD, robots, sitemap, font `preconnect`.
+   All mechanical, all high-leverage for a storefront. (Unique descriptions: done.)
 3. **Screenshots + `srcset`** — ~3 MB of gallery images across `games.html` / `about.html`.
 4. **Language flash + hreflang** — if the Spanish-speaking market matters.
 5. **Cleanup** — dead assets, inline styles, mobile nav focus management.
@@ -223,6 +287,18 @@ Worth recording so it is not broken later:
   *(Correction: an earlier draft of this report estimated 15.5 MB before, double-counting
   `DuckyClicker/feature-graphic.png`, which appears on `about.html` and `games.html`, not the
   homepage. 14.39 MB is the accurate figure.)*
+
+**Copy pass (2026-12-15):**
+
+- Titles and descriptions unique across all 4 pages in both languages; 35–57c titles, 135–144c
+  descriptions. Measured, not estimated.
+- Dictionary key coverage: **0 keys used in markup but absent from either language** (was 4 missing
+  in Spanish), and **0 dead keys** (was 7). Both dictionaries now hold 94 keys with identical key
+  sets — the first time they have been in parity.
+- Every `data-i18n` string in the markup now matches the English dictionary — 0 real divergences.
+  (`aria`-label keys and the language-locked Spanish privacy page are excluded by design.)
+- Both game fact lists render identical label sets: Genre / Platform / Price.
+- Structural recheck unchanged: 0 missing `alt`, 0 missing dimensions, 0 duplicate `id`.
 
 **Still requires a real browser — open:**
 

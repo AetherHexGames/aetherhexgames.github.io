@@ -6,10 +6,14 @@
 const translations = {
   en: {
     "meta.title": "Aether Hex Games — Indie Game Studio",
-    "meta.title.games": "Our games — Aether Hex Games",
-    "meta.title.about": "About — Aether Hex Games",
+    "meta.title.games": "Ducky Clicker & Mech Spa — Aether Hex Games",
+    "meta.title.about": "About the Studio — Aether Hex Games",
     "meta.description":
-      "Aether Hex Games is an indie studio crafting playful games — from cozy idle clickers to pixel-art management sims.",
+      "Aether Hex Games is a tiny indie studio making playful games — from Ducky Clicker, a cozy idle clicker, to Mech Spa, a pixel-art management sim.",
+    "meta.description.games":
+      "Ducky Clicker and Mech Spa — screenshots, platforms and details for both Aether Hex Games titles. A cozy idle clicker and a pixel-art sim.",
+    "meta.description.about":
+      "Meet Aether Hex Games, the tiny independent studio behind Ducky Clicker and Mech Spa. Who we are, what we believe, and how to reach us.",
     "skip.link": "Skip to content",
 
     "nav.home": "Home",
@@ -26,7 +30,6 @@ const translations = {
     "alt.ducky.feature": "Ducky Clicker feature graphic",
     "alt.mech.feature": "Mech Spa feature graphic",
 
-    "hero.eyebrow": "Indie game studio",
     "hero.title": "Every game with a spark of <em>aether</em>.",
     "hero.lede":
       "Aether Hex Games is a small indie studio building playful worlds — from cozy idle clickers to quirky pixel-art sims.",
@@ -35,7 +38,6 @@ const translations = {
     "hero.float.ducky": "Ducky Clicker",
     "hero.float.mech": "Mech Spa",
 
-    "featured.eyebrow": "Featured",
     "featured.title": "Our games",
     "featured.lede":
       "Two titles, two very different vibes — both made with the same obsession for feel and fun.",
@@ -53,12 +55,12 @@ const translations = {
     "game.ducky.fact.genre.value": "Idle clicker",
     "game.ducky.fact.platform": "Platform",
     "game.ducky.fact.platform.value": "Android",
-    "game.ducky.fact.price": "Pricing Model",
+    "game.ducky.fact.price": "Price",
     "game.ducky.fact.price.value": "Free to play",
 
     "game.mech.name": "Mech Spa",
     "game.mech.tag": "Management · Pixel art",
-    "game.mech.platform.tag": "Premium",
+    "game.mech.platform.tag": "Steam",
     "game.mech.blurb":
       "Run a relaxing spa for hardworking mechs. Swap oils, refresh facemasks, and customize every hangar so clients keep coming back.",
     "game.mech.desc1":
@@ -69,12 +71,11 @@ const translations = {
     "game.mech.fact.genre.value": "Management sim",
     "game.mech.fact.platform": "Platform",
     "game.mech.fact.platform.value": "Steam",
-    "game.mech.fact.price": "Pricing Model",
+    "game.mech.fact.price": "Price",
     "game.mech.fact.price.value": "Premium",
 
     "card.cta": "View details",
 
-    "about.eyebrow": "The studio",
     "about.title": "Built by a tiny team",
     "about.text":
       "We're a small studio that believes big fun doesn't need a big budget. Every pixel, sound, and mechanic is crafted with players in mind.",
@@ -127,7 +128,8 @@ const translations = {
       "Collaborations, press kits, or a friendly hello — drop us a line and we'll get back to you.",
     "cta.button": "Get in touch",
 
-    "footer.tagline": "The cauldron of games with magic.",
+    "footer.tagline.home": "We fill the cauldron with magic.",
+    "footer.tagline.studio": "Small team. Big heart.",
     "footer.contact": "Contact",
     "footer.privacy": "Privacy policy",
     "footer.rights": "All rights reserved.",
@@ -137,10 +139,14 @@ const translations = {
 
   es: {
     "meta.title": "Aether Hex Games — Estudio de videojuegos indie",
-    "meta.title.games": "Nuestros juegos — Aether Hex Games",
-    "meta.title.about": "Nosotros — Aether Hex Games",
+    "meta.title.games": "Ducky Clicker y Mech Spa — Aether Hex Games",
+    "meta.title.about": "Sobre el estudio — Aether Hex Games",
     "meta.description":
-      "Aether Hex Games es un estudio indie que crea juegos divertidos — desde clickers idle acogedores hasta sims de gestión en pixel art.",
+      "Aether Hex Games es un pequeño estudio indie que crea juegos divertidos — desde Ducky Clicker, un clicker idle acogedor, hasta Mech Spa, un simulador en pixel art.",
+    "meta.description.games":
+      "Ducky Clicker y Mech Spa — capturas, plataformas y detalles de los dos títulos de Aether Hex Games. Un clicker idle y un simulador en pixel art.",
+    "meta.description.about":
+      "Conoce Aether Hex Games, el pequeño estudio independiente detrás de Ducky Clicker y Mech Spa. Quiénes somos, en qué creemos y cómo contactarnos.",
     "skip.link": "Saltar al contenido",
 
     "nav.home": "Inicio",
@@ -157,7 +163,6 @@ const translations = {
     "alt.ducky.feature": "Gráfico promocional de Ducky Clicker",
     "alt.mech.feature": "Gráfico promocional de Mech Spa",
 
-    "hero.eyebrow": "Estudio de juegos indie",
     "hero.title": "Juegos con una chispa de <em>éter</em>.",
     "hero.lede":
       "Aether Hex Games es un pequeño estudio indie que crea mundos juguetones — desde clickers idle acogedores hasta sims pixel art con mucha personalidad.",
@@ -166,7 +171,6 @@ const translations = {
     "hero.float.ducky": "Ducky Clicker",
     "hero.float.mech": "Mech Spa",
 
-    "featured.eyebrow": "Destacados",
     "featured.title": "Nuestros juegos",
     "featured.lede":
       "Dos títulos, dos ambientes muy distintos — creados con la misma obsesión por el tacto y la diversión.",
@@ -198,14 +202,13 @@ const translations = {
       "Personaliza el hangar, atiende a una clientela colorida y haz crecer tu reputación mech a mech reluciente.",
     "game.mech.fact.genre": "Género",
     "game.mech.fact.genre.value": "Simulador de gestión",
-    "game.mech.fact.art": "Arte",
-    "game.mech.fact.art.value": "Pixel art",
-    "game.mech.fact.setting": "Ambiente",
-    "game.mech.fact.setting.value": "Hangar de mechs",
+    "game.mech.fact.platform": "Plataforma",
+    "game.mech.fact.platform.value": "Steam",
+    "game.mech.fact.price": "Precio",
+    "game.mech.fact.price.value": "Premium",
 
     "card.cta": "Ver detalles",
 
-    "about.eyebrow": "El estudio",
     "about.title": "Hecho por un equipo diminuto",
     "about.text":
       "Somos un pequeño estudio que cree que la gran diversión no necesita un gran presupuesto. Cada píxel, sonido y mecánica está pensado para los jugadores.",
@@ -258,7 +261,8 @@ const translations = {
       "Colaboraciones, kits de prensa o un simple hola — escríbenos y te responderemos.",
     "cta.button": "Contáctanos",
 
-    "footer.tagline": "El caldero de juegos mágicos.",
+    "footer.tagline.home": "Llenamos el caldero con magia.",
+    "footer.tagline.studio": "Equipo pequeño. Gran corazón.",
     "footer.contact": "Contacto",
     "footer.privacy": "Política de privacidad",
     "footer.rights": "Todos los derechos reservados.",
