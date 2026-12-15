@@ -16,6 +16,7 @@ const translations = {
     "nav.games": "Games",
     "nav.about": "About",
     "nav.label": "Main navigation",
+    "nav.footer": "Footer navigation",
     "nav.toggle": "Toggle menu",
     "lang.label": "Language",
 
@@ -120,7 +121,6 @@ const translations = {
     "contact.title": "Say hello",
     "contact.text":
       "Questions, feedback, or just want to say hi? We read every message.",
-    "contact.email.label": "Contact email",
 
     "cta.title": "Want to work together?",
     "cta.text":
@@ -147,6 +147,7 @@ const translations = {
     "nav.games": "Juegos",
     "nav.about": "Nosotros",
     "nav.label": "Navegación principal",
+    "nav.footer": "Navegación del pie de página",
     "nav.toggle": "Abrir menú",
     "lang.label": "Idioma",
 
@@ -251,7 +252,6 @@ const translations = {
     "contact.title": "Salúdanos",
     "contact.text":
       "¿Preguntas, comentarios o solo quieres saludar? Leemos todos los mensajes.",
-    "contact.email.label": "Correo de contacto",
 
     "cta.title": "¿Quieres trabajar con nosotros?",
     "cta.text":
@@ -274,6 +274,9 @@ const translations = {
 
   const STORAGE_KEY = "ahg-lang";
   const SUPPORTED = ["en", "es"];
+
+  // Pages authored in a single language are never swapped (see data-lang-locked).
+  const isLangLocked = document.documentElement.hasAttribute("data-lang-locked");
 
   const getInitialLang = () => {
     const stored = localStorage.getItem(STORAGE_KEY);
@@ -431,6 +434,26 @@ const translations = {
     });
   };
 
+  /* ---------- Hero background video ---------- */
+  const initHeroVideo = () => {
+    const video = document.querySelector(".hero__video");
+    if (!video) return;
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+    const saveData =
+      navigator.connection && navigator.connection.saveData === true;
+
+    if (!reduceMotion && !saveData) return;
+
+    // Keep the poster, drop the video payload entirely.
+    video.removeAttribute("autoplay");
+    video.pause();
+    video.querySelectorAll("source").forEach((source) => source.remove());
+    video.load();
+  };
+
   /* ---------- Reveal on scroll ---------- */
   const initReveal = () => {
     const targets = document.querySelectorAll(".reveal");
@@ -468,7 +491,8 @@ const translations = {
   };
 
   document.addEventListener("DOMContentLoaded", () => {
-    initLanguage();
+    if (!isLangLocked) initLanguage();
+    initHeroVideo();
     initNav();
     initHeader();
     initGalleries();

@@ -207,8 +207,8 @@ ol[role="list"] {
 .btn--primary {
   background: linear-gradient(
     135deg,
-    var(--color-brand),
-    var(--color-brand-strong)
+    #8753f3,
+    #6b3fef
   );
   color: #fff;
   box-shadow: 0 14px 34px -14px rgba(155, 108, 255, 0.9);
@@ -346,6 +346,10 @@ ol[role="list"] {
 
 html.js .lang {
   display: inline-flex;
+}
+
+html.js[data-lang-locked] .lang {
+  display: none;
 }
 
 .lang__btn {
