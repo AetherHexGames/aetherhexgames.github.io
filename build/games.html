@@ -9,9 +9,16 @@
       data-i18n-content="meta.description.games"
       content="Ducky Clicker and Mech Spa — screenshots, platforms and details for both Aether Hex Games titles. A cozy idle clicker and a pixel-art sim."
     >
-    <meta name="theme-color" content="#0b0a12">
+    <meta name="theme-color" content="#0c0b15">
     <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@400;500&display=swap"
+    >
     <link rel="stylesheet" href="css/styles.css">
+    <script>document.documentElement.classList.add("js");</script>
     <script src="js/main.js" defer></script>
   </head>
   <body>
@@ -78,19 +85,9 @@
       <!-- Ducky Clicker -->
       <section class="section container" aria-labelledby="duckyclicker-title">
         <article class="game" id="duckyclicker">
-          <div class="game__banner reveal">
-            <img
-              src="assets/DuckyClicker/feature-graphic.png"
-              width="1024"
-              height="500"
-              alt="Ducky Clicker feature graphic"
-              data-i18n-alt="alt.ducky.feature"
-            >
-          </div>
-
           <div class="game__header reveal">
             <div>
-              <div class="card__tags" style="margin-bottom: 0.6rem">
+              <div class="tags">
                 <span class="tag" data-i18n="game.ducky.tag">Idle · Clicker</span>
                 <span class="tag" data-i18n="game.ducky.platform.tag">Android</span>
               </div>
@@ -103,16 +100,15 @@
             </a>
           </div>
 
-          <div class="game__body">
-            <div class="game__prose reveal">
-              <p data-i18n="game.ducky.desc1">
-                Ducky Clicker is a chill idle clicker about raising the world's most pampered duck.
-                Tap to earn, unlock silly hats, and fill your Duck Center with upgrades.
-              </p>
-              <p data-i18n="game.ducky.desc2">
-                Every session brings new unlockables to chase — no pressure, no timers, just bubbles
-                and quacks.
-              </p>
+          <div class="game__stage">
+            <div class="game__banner reveal">
+              <img
+                src="assets/DuckyClicker/feature-graphic.png"
+                width="1024"
+                height="500"
+                alt="Ducky Clicker feature graphic"
+                data-i18n-alt="alt.ducky.feature"
+              >
             </div>
 
             <div class="game__facts reveal">
@@ -131,8 +127,19 @@
             </div>
           </div>
 
+          <div class="game__prose reveal">
+            <p data-i18n="game.ducky.desc1">
+              Ducky Clicker is a chill idle clicker about raising the world's most pampered duck.
+              Tap to earn, unlock silly hats, and fill your Duck Center with upgrades.
+            </p>
+            <p data-i18n="game.ducky.desc2">
+              Every session brings new unlockables to chase — no pressure, no timers, just bubbles
+              and quacks.
+            </p>
+          </div>
+
           <!-- Screenshots -->
-          <div class="gallery gallery--landscape reveal" aria-labelledby="ducky-gallery-title">
+          <div class="gallery reveal" aria-labelledby="ducky-gallery-title">
             <h3 class="gallery__title" id="ducky-gallery-title" data-i18n="gallery.title">
               Screenshots
             </h3>
@@ -213,19 +220,9 @@
 
         <!-- Mech Spa -->
         <article class="game" id="mechspa">
-          <div class="game__banner reveal">
-            <img
-              src="assets/MechSpa/feature-graphic.png"
-              width="1024"
-              height="500"
-              alt="Mech Spa feature graphic"
-              data-i18n-alt="alt.mech.feature"
-            >
-          </div>
-
           <div class="game__header reveal">
             <div>
-              <div class="card__tags" style="margin-bottom: 0.6rem">
+              <div class="tags">
                 <span class="tag" data-i18n="game.mech.tag">Management · Pixel art</span>
                 <span class="tag" data-i18n="game.mech.platform.tag">Steam</span>
               </div>
@@ -233,16 +230,15 @@
             </div>
           </div>
 
-          <div class="game__body">
-            <div class="game__prose reveal">
-              <p data-i18n="game.mech.desc1">
-                Mech Spa is a pixel-art management game where battle-worn mechs come to unwind.
-                Perform oil changes, facemasks, and other minigames to keep them gleaming.
-              </p>
-              <p data-i18n="game.mech.desc2">
-                Customize the hangar, serve a colorful clientele, and grow your reputation one
-                shiny mech at a time.
-              </p>
+          <div class="game__stage">
+            <div class="game__banner reveal">
+              <img
+                src="assets/MechSpa/feature-graphic.png"
+                width="1024"
+                height="500"
+                alt="Mech Spa feature graphic"
+                data-i18n-alt="alt.mech.feature"
+              >
             </div>
 
             <div class="game__facts reveal">
@@ -259,6 +255,17 @@
                 <span class="fact__value" data-i18n="game.mech.fact.price.value">Premium</span>
               </div>
             </div>
+          </div>
+
+          <div class="game__prose reveal">
+            <p data-i18n="game.mech.desc1">
+              Mech Spa is a pixel-art management game where battle-worn mechs come to unwind.
+              Perform oil changes, facemasks, and other minigames to keep them gleaming.
+            </p>
+            <p data-i18n="game.mech.desc2">
+              Customize the hangar, serve a colorful clientele, and grow your reputation one
+              shiny mech at a time.
+            </p>
           </div>
 
           <!-- Screenshots -->

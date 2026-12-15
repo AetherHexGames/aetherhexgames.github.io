@@ -9,9 +9,16 @@
       data-i18n-content="meta.description.about"
       content="Meet Aether Hex Games, the tiny independent studio behind Ducky Clicker and Mech Spa. Who we are, what we believe, and how to reach us."
     >
-    <meta name="theme-color" content="#0b0a12">
+    <meta name="theme-color" content="#0c0b15">
     <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@400;500&display=swap"
+    >
     <link rel="stylesheet" href="css/styles.css">
+    <script>document.documentElement.classList.add("js");</script>
     <script src="js/main.js" defer></script>
   </head>
   <body>
@@ -79,7 +86,7 @@
         <div class="split split--reverse">
           <div class="reveal">
             <h2 class="section-title" id="story-title" data-i18n="story.title">Who we are</h2>
-            <div class="prose" style="margin-top: 1.25rem">
+            <div class="prose">
               <p data-i18n="story.p1">
                 Aether Hex Games is an independent game studio with a simple mission: make the
                 games we'd want to play ourselves.
@@ -113,9 +120,8 @@
           What we believe
         </h2>
 
-        <div class="value-grid" style="margin-top: 2.25rem">
+        <div class="value-grid">
           <article class="value reveal">
-            <div class="value__hex" aria-hidden="true"></div>
             <h3 class="value__title" data-i18n="value1.title">Players first</h3>
             <p class="value__text" data-i18n="value1.text">
               Every decision starts with one question: does this make the game more fun?
@@ -123,7 +129,6 @@
           </article>
 
           <article class="value reveal">
-            <div class="value__hex" aria-hidden="true"></div>
             <h3 class="value__title" data-i18n="value2.title">Handcrafted</h3>
             <p class="value__text" data-i18n="value2.text">
               We'd rather ship ten great levels than a hundred forgettable ones.
@@ -131,7 +136,6 @@
           </article>
 
           <article class="value reveal">
-            <div class="value__hex" aria-hidden="true"></div>
             <h3 class="value__title" data-i18n="value3.title">Small &amp; focused</h3>
             <p class="value__text" data-i18n="value3.text">
               Small team, short loops, honest scope — that's how we finish what we start.

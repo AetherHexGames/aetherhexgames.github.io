@@ -352,21 +352,33 @@ const translations = {
     const nav = document.querySelector("#site-nav");
     if (!toggle || !nav) return;
 
-    const setOpen = (open) => {
+    const setOpen = (open, returnFocus = false) => {
       nav.classList.toggle("is-open", open);
       toggle.setAttribute("aria-expanded", String(open));
+      if (open) {
+        // Move focus into the opened menu.
+        const firstLink = nav.querySelector(".nav__link");
+        if (firstLink) firstLink.focus();
+      } else if (returnFocus) {
+        // Return focus to the toggle when the menu is dismissed.
+        toggle.focus();
+      }
     };
 
     toggle.addEventListener("click", () => {
-      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+      const open = toggle.getAttribute("aria-expanded") !== "true";
+      setOpen(open, !open);
     });
 
     nav.addEventListener("click", (event) => {
+      // Navigation in progress: close without stealing focus.
       if (event.target.closest("a")) setOpen(false);
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setOpen(false, true);
+      }
     });
 
     window.addEventListener("resize", () => {
@@ -474,8 +486,12 @@ const translations = {
 
     const observer = new IntersectionObserver(
       (entries) => {
+        let batch = 0;
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            // Stagger siblings revealed together, capped per DESIGN.md (<= 240ms).
+            entry.target.style.transitionDelay = Math.min(batch * 80, 240) + "ms";
+            batch += 1;
             entry.target.classList.add("is-visible");
             observer.unobserve(entry.target);
           }

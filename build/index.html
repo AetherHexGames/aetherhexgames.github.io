@@ -9,9 +9,16 @@
       data-i18n-content="meta.description"
       content="Aether Hex Games is a tiny indie studio making playful games — from Ducky Clicker, a cozy idle clicker, to Mech Spa, a pixel-art management sim."
     >
-    <meta name="theme-color" content="#0b0a12">
+    <meta name="theme-color" content="#0c0b15">
     <link rel="icon" type="image/png" href="assets/developer-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;600;700&family=Pixelify+Sans:wght@400;500&display=swap"
+    >
     <link rel="stylesheet" href="css/styles.css">
+    <script>document.documentElement.classList.add("js");</script>
     <script src="js/main.js" defer></script>
   </head>
   <body>
@@ -64,7 +71,7 @@
     </header>
 
     <main id="main">
-      <!-- Hero -->
+      <!-- Hero: asymmetric, game art cluster on the right -->
       <section class="hero">
         <video
           class="hero__video"
@@ -80,12 +87,8 @@
           <source src="assets/animated-video-bg.webm" type="video/webm">
           Your browser does not support HTML video.
         </video>
-        <div class="hero__bg" aria-hidden="true"></div>
-        <!-- <div class="hero__grid" aria-hidden="true"></div> -->
-        <span class="hex hex--1" aria-hidden="true"></span>
-        <span class="hex hex--2" aria-hidden="true"></span>
-        <span class="hex hex--3" aria-hidden="true"></span>
-        <span class="hex hex--4" aria-hidden="true"></span>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
         <div class="hero__inner container">
           <div>
             <h1 class="hero__title" data-i18n="hero.title">Every game with a spark of <em>aether</em>.</h1>
@@ -93,7 +96,7 @@
               Aether Hex Games is a small indie studio building playful worlds — from cozy idle
               clickers to quirky pixel-art sims.
             </p>
-            <div class="hero__actions" style="margin-top: 1.75rem">
+            <div class="hero__actions">
               <a class="btn btn--primary" href="games.html" data-i18n="hero.cta.games">
                 Explore our games
               </a>
@@ -103,8 +106,8 @@
             </div>
           </div>
 
-          <div class="hero__icons">
-            <figure class="game-float">
+          <div class="hero__art">
+            <figure class="hero__game">
               <img
                 src="assets/DuckyClicker/app-icon.png"
                 width="512"
@@ -112,9 +115,9 @@
                 alt="Ducky Clicker app icon showing a sailor duck"
                 data-i18n-alt="alt.ducky.icon"
               >
-              <figcaption class="game-float__label" data-i18n="hero.float.ducky">Ducky Clicker</figcaption>
+              <figcaption class="hero__game-label" data-i18n="hero.float.ducky">Ducky Clicker</figcaption>
             </figure>
-            <figure class="game-float">
+            <figure class="hero__game">
               <img
                 src="assets/MechSpa/app-icon.png"
                 width="512"
@@ -122,78 +125,82 @@
                 alt="Mech Spa app icon showing a red pixel-art mech"
                 data-i18n-alt="alt.mech.icon"
               >
-              <figcaption class="game-float__label" data-i18n="hero.float.mech">Mech Spa</figcaption>
+              <figcaption class="hero__game-label" data-i18n="hero.float.mech">Mech Spa</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <!-- Featured games -->
-      <section class="section container" aria-labelledby="featured-title">
-        <h2 class="section-title reveal" id="featured-title" data-i18n="featured.title">Our games</h2>
-        <p class="section-lede reveal" data-i18n="featured.lede">
-          Two titles, two very different vibes — both made with the same obsession for feel and fun.
-        </p>
+      <!-- Featured games: alternating full-bleed marquee bands -->
+      <section aria-labelledby="featured-title">
+        <div class="section--tight container">
+          <h2 class="section-title reveal" id="featured-title" data-i18n="featured.title">Our games</h2>
+          <p class="section-lede reveal" data-i18n="featured.lede">
+            Two titles, two very different vibes — both made with the same obsession for feel and fun.
+          </p>
+        </div>
 
-        <div class="card-grid" style="margin-top: 2.25rem">
-          <article class="card reveal">
-            <div class="card__media">
+        <article class="marquee marquee--alt">
+          <div class="marquee__inner container">
+            <div class="marquee__art reveal">
               <img
-                src="assets/DuckyClicker/app-icon.png"
-                width="512"
-                height="512"
+                src="assets/DuckyClicker/feature-graphic.png"
+                width="1024"
+                height="500"
                 loading="lazy"
-                alt="Ducky Clicker app icon showing a sailor duck"
-                data-i18n-alt="alt.ducky.icon"
+                alt="Ducky Clicker feature graphic"
+                data-i18n-alt="alt.ducky.feature"
               >
             </div>
-            <div class="card__body">
-              <div class="card__tags">
+            <div class="marquee__body reveal">
+              <div class="tags">
                 <span class="tag" data-i18n="game.ducky.tag">Idle · Clicker</span>
                 <span class="tag" data-i18n="game.ducky.platform.tag">Android</span>
               </div>
-              <h3 class="card__title" data-i18n="game.ducky.name">Ducky Clicker</h3>
-              <p class="card__text" data-i18n="game.ducky.blurb">
+              <h3 class="marquee__title" data-i18n="game.ducky.name">Ducky Clicker</h3>
+              <p class="marquee__text" data-i18n="game.ducky.blurb">
                 Tap, customize, and collect your way through the coziest bath time on mobile.
                 Unlock hats, build your Duck Center, and gather a whole flock of quacky rewards.
               </p>
-              <div class="card__actions">
-                <a class="btn btn--primary btn--small" href="games.html#duckyclicker" data-i18n="card.cta">
+              <div class="actions">
+                <a class="btn btn--primary" href="games.html#duckyclicker" data-i18n="card.cta">
                   View details
                 </a>
               </div>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="card reveal">
-            <div class="card__media">
+        <article class="marquee marquee--flip">
+          <div class="marquee__inner container">
+            <div class="marquee__art reveal">
               <img
-                src="assets/MechSpa/app-icon.png"
-                width="512"
-                height="512"
+                src="assets/MechSpa/feature-graphic.png"
+                width="1024"
+                height="500"
                 loading="lazy"
-                alt="Mech Spa app icon showing a red pixel-art mech"
-                data-i18n-alt="alt.mech.icon"
+                alt="Mech Spa feature graphic"
+                data-i18n-alt="alt.mech.feature"
               >
             </div>
-            <div class="card__body">
-              <div class="card__tags">
+            <div class="marquee__body reveal">
+              <div class="tags">
                 <span class="tag" data-i18n="game.mech.tag">Management · Pixel art</span>
                 <span class="tag" data-i18n="game.mech.platform.tag">Steam</span>
               </div>
-              <h3 class="card__title" data-i18n="game.mech.name">Mech Spa</h3>
-              <p class="card__text" data-i18n="game.mech.blurb">
+              <h3 class="marquee__title" data-i18n="game.mech.name">Mech Spa</h3>
+              <p class="marquee__text" data-i18n="game.mech.blurb">
                 Run a relaxing spa for hardworking mechs. Swap oils, refresh facemasks, and
                 customize every hangar so clients keep coming back.
               </p>
-              <div class="card__actions">
-                <a class="btn btn--primary btn--small" href="games.html#mechspa" data-i18n="card.cta">
+              <div class="actions">
+                <a class="btn btn--primary" href="games.html#mechspa" data-i18n="card.cta">
                   View details
                 </a>
               </div>
             </div>
-          </article>
-        </div>
+          </div>
+        </article>
       </section>
 
       <!-- About teaser -->
@@ -207,19 +214,19 @@
               We're a small studio that believes big fun doesn't need a big budget. Every pixel,
               sound, and mechanic is crafted with players in mind.
             </p>
-            <div style="margin-top: 1.75rem">
+            <div class="actions">
               <a class="btn btn--ghost" href="about.html" data-i18n="about.cta">Our story</a>
             </div>
           </div>
 
           <div class="split__media reveal">
             <img
-              src="assets/MechSpa/feature-graphic.png"
-              width="1024"
-              height="500"
+              src="assets/MechSpa/screenshots/hangar-customization-1.jpg"
+              width="1920"
+              height="1082"
               loading="lazy"
-              alt="Mech Spa feature graphic"
-              data-i18n-alt="alt.mech.feature"
+              alt="Mech Spa hangar customization"
+              data-i18n-alt="alt.mech.hangar1"
             >
           </div>
         </div>

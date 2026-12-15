@@ -149,7 +149,9 @@ main CTA on every page.
 11. **No `robots.txt`, no `sitemap.xml`** in `build/`. `duckyclicker/privacy.html` is currently
     reachable only from `games.html:101` — the footer privacy links are commented out
     (`index.html:274`).
-12. **Fonts load through a CSS `@import`.** `build/css/styles.css:5` imports Google Fonts, producing
+12. **Fonts load through a CSS `@import`.** *(CLOSED 2026-12-15 by the design rebuild — fonts now
+   load via `<link rel="preconnect">` + `<link rel="stylesheet">` with trimmed weights in every
+   page head. Original finding kept for the record.)* `build/css/styles.css:5` imports Google Fonts, producing
     a serialized chain: HTML → CSS → font CSS → font files. No `preconnect` in any page. Move to
     `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>` + `<link rel="stylesheet">`
     in each `<head>`. Inter **and** Rubik are requested across full weight ranges with italics;
@@ -169,13 +171,16 @@ main CTA on every page.
 
 ## Low (5 found, 0 fixed — open backlog)
 
-16. **Mobile nav has no focus management.** `main.js` toggles `aria-expanded` and closes on Escape,
+16. **Mobile nav has no focus management.** *(CLOSED 2026-12-15 by the design rebuild — the menu
+   now moves focus to the first link on open and returns it to the toggle on close/Escape.)*
+   `main.js` toggles `aria-expanded` and closes on Escape,
     but focus never moves into the opened menu and is not returned to the toggle. Acceptable, not
     exemplary. (Closed-state menus use `visibility: hidden`, so their links are correctly
     unfocusable — no keyboard trap.)
 17. **Gallery label is JS-only.** `role="group"` on `.gallery__track` (`games.html:139,269`) has no
     `aria-label` until `applyLanguage` runs.
-18. **Nine inline `style=""` attributes** (`index.html:95,137,209`; `about.html:82,116`;
+18. **Nine inline `style=""` attributes** *(CLOSED 2026-12-15 by the design rebuild — zero remain;
+   spacing moved to layout rules.)* (`index.html:95,137,209`; `about.html:82,116`;
     `games.html:93,228`). Code quality now, and they block any future CSP without `unsafe-inline`.
 19. **~2.1 MB of dead assets** in the repo: `DuckyClicker/feature-graphic-alt.png` (1.7 MB),
     `DuckyClicker/logo.png` (357 KB), `MechSpa/logo.png` (20 KB) — zero references.
